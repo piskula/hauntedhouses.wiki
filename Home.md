@@ -1,4 +1,4 @@
-[Project description](https://github.com/piskula/hauntedhouses/blob/master/README.md)
+Project description: [Link](https://github.com/piskula/hauntedhouses/blob/master/README.md)
 
 Use case diagram: ![](https://github.com/piskula/hauntedhouses/blob/master/diagrams/use-case-diagram.PNG)
 
